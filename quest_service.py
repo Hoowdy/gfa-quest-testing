@@ -53,5 +53,5 @@ def select_executor(quest: Quest, author_id: int, application_id: int) -> Quest:
             app.status = "REJECTED"
 
     quest.executor_id = target_app.applicant_id
-    quest.status = "OPEN"
+    quest.status = "IN_PROGRESS"
     return quest
